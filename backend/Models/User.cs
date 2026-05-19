@@ -1,6 +1,3 @@
-
-
-
 namespace CanvasBid.Models;
 
 public class User
